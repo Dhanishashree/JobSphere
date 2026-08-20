@@ -1,0 +1,152 @@
+.companies-page {
+  min-height: 100vh;
+  background: #f8f9ff;
+}
+
+.companies-hero {
+  padding: 80px 6%;
+  text-align: center;
+  background: linear-gradient(135deg, #ffffff, #f1efff);
+}
+
+.eyebrow {
+  color: #5b50ff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.companies-hero h1 {
+  font-size: 56px;
+  margin: 15px 0;
+  color: #111827;
+}
+
+.companies-hero h1 span {
+  color: #5b50ff;
+}
+
+.companies-hero p {
+  color: #64748b;
+  font-size: 18px;
+}
+
+.companies-hero input {
+  margin-top: 25px;
+  width: min(600px, 90%);
+  padding: 16px 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+.companies-section {
+  padding: 60px 6%;
+}
+
+.companies-heading {
+  margin-bottom: 30px;
+}
+
+.companies-heading h2 {
+  font-size: 30px;
+}
+
+.companies-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.company-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.company-avatar {
+  width: 62px;
+  height: 62px;
+  border-radius: 15px;
+  background: #efedff;
+  color: #5b50ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.company-card h3 {
+  margin: 20px 0 10px;
+  font-size: 20px;
+}
+
+.company-card p {
+  color: #64748b;
+}
+
+.company-card span {
+  display: block;
+  margin: 18px 0;
+  color: #5b50ff;
+  font-weight: 600;
+}
+
+.company-card button {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #5b50ff;
+  border-radius: 9px;
+  background: white;
+  color: #5b50ff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.company-card button:hover {
+  background: #5b50ff;
+  color: white;
+}
+
+.company-message {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+@media (max-width: 900px) {
+  .companies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .companies-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .companies-hero h1 {
+    font-size: 40px;
+  }
+}
+.company-view-jobs {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #5b50ff;
+  border-radius: 9px;
+  background: white;
+  color: #5b50ff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.company-view-jobs:hover {
+  background: #5b50ff;
+  color: white;
+}

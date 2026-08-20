@@ -1,0 +1,95 @@
+.register-page {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background: #f8f9ff;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 470px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-label {
+  color: #5b50ff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.register-header h1 {
+  color: #111827;
+  margin: 12px 0;
+}
+
+.register-header h1 span {
+  color: #5b50ff;
+}
+
+.register-header p:last-child {
+  color: #64748b;
+}
+
+.register-field {
+  margin-bottom: 18px;
+}
+
+.register-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.register-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+.register-field input:focus {
+  border-color: #5b50ff;
+}
+
+.register-button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #5b50ff;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-button:disabled {
+  opacity: 0.7;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 25px;
+  color: #64748b;
+}
+
+.login-text a {
+  color: #5b50ff;
+  font-weight: 700;
+  text-decoration: none;
+}

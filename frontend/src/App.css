@@ -1,0 +1,418 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.app {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #111827;
+  overflow-x: hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #eef0f4;
+}
+
+.navbar-container {
+  width: 100%;
+  max-width: 100%;
+  height: 76px;
+  margin: 0 auto;
+  padding: 0 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #635bff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 34px;
+}
+
+.nav-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #635bff;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.login-btn,
+.signup-btn {
+  padding: 10px 18px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.login-btn {
+  background: transparent;
+  border: 1px solid #e2e5eb;
+  color: #374151;
+}
+
+.signup-btn {
+  border: none;
+  background: #635bff;
+  color: white;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  width: 100%;
+  max-width: 100%;
+  min-height: 570px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 24px 80px;
+
+  background:
+    radial-gradient(
+      circle at 50% 10%,
+      rgba(99, 91, 255, 0.13),
+      transparent 38%
+    ),
+    #ffffff;
+}
+
+.hero-content {
+  max-width: 900px;
+  width: 100%;
+  min-width: 0;
+}
+
+.hero-tag {
+  color: #635bff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(45px, 6vw, 72px);
+  line-height: 1.04;
+  letter-spacing: -3px;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: #635bff;
+}
+
+.hero-description {
+  max-width: 650px;
+  margin: 25px auto 38px;
+
+  color: #667085;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-box {
+  width: 100%;
+  max-width: 820px;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+
+  background: white;
+  border: 1px solid #e4e7ec;
+  border-radius: 14px;
+  padding: 7px;
+
+  box-shadow:
+    0 12px 35px rgba(15, 23, 42, 0.08);
+}
+
+.search-field {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+}
+
+.search-field span {
+  font-size: 20px;
+  color: #7b8190;
+  flex-shrink: 0;
+}
+
+.search-field input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #111827;
+}
+
+.search-field input::placeholder {
+  color: #98a0ae;
+}
+
+.search-divider {
+  height: 34px;
+  width: 1px;
+  flex-shrink: 0;
+  background: #e6e8ed;
+}
+
+.search-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 14px 22px;
+
+  background: #635bff;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+
+  transition: 0.2s ease;
+}
+
+.search-btn:hover {
+  background: #5148e8;
+}
+
+.popular-searches {
+  display: flex;
+  justify-content: center;
+  gap: 17px;
+
+  margin-top: 18px;
+
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+
+.popular-searches span {
+  color: #98a0ae;
+}
+
+.popular-searches a {
+  color: #667085;
+  text-decoration: none;
+}
+
+.popular-searches a:hover {
+  color: #635bff;
+}
+
+/* =========================
+   CATEGORIES
+========================= */
+
+.categories {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.section-label {
+  margin: 0 0 8px;
+
+  color: #635bff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: -1px;
+}
+
+.view-all {
+  color: #635bff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.category-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.category-card {
+  min-width: 0;
+  padding: 26px;
+
+  border: 1px solid #eaecf0;
+  border-radius: 16px;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+}
+
+.category-icon {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+  background: #f3f2ff;
+
+  font-size: 21px;
+}
+
+.category-card h3 {
+  margin: 18px 0 7px;
+  font-size: 17px;
+}
+
+.category-card p {
+  margin: 0;
+  color: #7b8190;
+  font-size: 13px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+  .nav-links {
+    display: none;
+  }
+
+  .navbar-container {
+    padding: 0 18px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .search-field {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .search-divider {
+    width: 90%;
+    height: 1px;
+  }
+
+  .search-btn {
+    width: 100%;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .hero {
+    padding-top: 70px;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .popular-searches {
+    flex-wrap: wrap;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-actions .login-btn {
+    display: none;
+  }
+
+  .categories {
+    padding: 70px 20px;
+  }
+}
